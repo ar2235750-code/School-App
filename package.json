@@ -1,0 +1,27 @@
+{
+  "name": "school-technology-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Multi-application School Technology Platform with Centralized NestJS Backend and Prisma ORM",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "dev:api": "npm run dev --workspace=@school/api",
+    "dev:admin": "npm run dev --workspace=@school/admin-web",
+    "dev:teacher": "npm run dev --workspace=@school/teacher-web",
+    "dev:student": "npm run dev --workspace=@school/student-web",
+    "dev:parent": "npm run dev --workspace=@school/parent-web",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "clean": "turbo run clean"
+  },
+  "devDependencies": {
+    "turbo": "^2.4.4",
+    "typescript": "^5.7.3"
+  },
+  "packageManager": "npm@11.12.1"
+}

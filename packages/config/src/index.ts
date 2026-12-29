@@ -1,0 +1,17 @@
+export const APP_CONFIG = {
+  PORTS: {
+    API: 4000,
+    ADMIN_WEB: 3001,
+    TEACHER_WEB: 3002,
+    STUDENT_WEB: 3003,
+    PARENT_WEB: 3004
+  },
+  JWT: {
+    ACCESS_TOKEN_EXPIRY: '1d',
+    REFRESH_TOKEN_EXPIRY: '7d'
+  },
+  PAGINATION: {
+    DEFAULT_PAGE: 1,
+    DEFAULT_LIMIT: 20
+  }
+};
